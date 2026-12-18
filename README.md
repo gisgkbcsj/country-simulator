@@ -4,8 +4,9 @@
 
 ## 下载
 
-- 直接下载安装包：[老蒋模拟器.apk](https://github.com/gisgkbcsj/daily-checkin/raw/main/%E8%80%81%E8%92%8B%E6%A8%A1%E6%8B%9F%E5%99%A8.apk)
-- 或到 Release 页面下载：[Releases](https://github.com/gisgkbcsj/daily-checkin/releases/latest)
+- 直接下载安装包（Release 附件，已实测可下）：https://github.com/gisgkbcsj/daily-checkin/releases/download/v1.1/laojiang-simulator.apk
+- Release 页面：https://github.com/gisgkbcsj/daily-checkin/releases/latest
+- 仓库内文件：`老蒋模拟器.apk`（与 Release 附件同一文件）
 
 安装包大小：877962 字节  
 SHA-256：`825b5f66a05f15cc84933f7074a800697fdcace8a9a572d4bf32db1db65a7bba`
