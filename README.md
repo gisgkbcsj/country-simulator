@@ -1,15 +1,25 @@
-# 列国年代（老蒋模拟器）Android 安装包
+# 国家模拟器 · 烽火大陆
 
-一款单文件离线战略游戏：32 国可选、540+ 省份、陆海空与火箭军、外交与贸易金融、三阶段九年战役。
+一款单文件离线的国家战略模拟游戏：从 16 国池中自选 8 国入图，选择年代、扮演国与国家性格；在 3 年内管内政、科研、外交、贸易与金融，指挥陆海空三军和火箭军，到期按综合积分争第一。
+
+## 新手怎么玩
+
+- 开局：开始页选年代、勾选恰好 8 个入局国、选择扮演国与国家性格，点「开始游戏」。
+- 先看新手引导：首次进入有 8 步引导，之后可在「战报 → 手册」里重看。
+- 管好三个点：政治点（法案/决议）、国策点（国策树）、科研点（科技）；稳定与战争支持别掉太低。
+- 攒工业：生产页调民用/军用工厂与船坞；造兵前先看装备库存。
+- 外交与贸易：贸易协定、禁运、制裁、做空都能用；火箭军与导弹是后期武器。
+- 打仗：选中部队→点目标省行军/进攻；选中空军联队→点敌省或敌海区出击；选中舰队→点海区调动。
+- 每局推进 3 年，到期结算排名；核心领土丢太多会投降。
 
 ## 下载
 
-- 直接下载安装包（Release 附件，已实测可下）：https://github.com/gisgkbcsj/lieguo-niandai/releases/download/v1.1/laojiang-simulator.apk
-- Release 页面：https://github.com/gisgkbcsj/lieguo-niandai/releases/latest
-- 仓库内文件：`老蒋模拟器.apk`（与 Release 附件同一文件）
+- 直接下载安装包（Release）：https://github.com/gisgkbcsj/country-simulator/releases/download/v1.2/country-simulator.apk
+- Release 页面：https://github.com/gisgkbcsj/country-simulator/releases/latest
+- 仓库内文件：`国家模拟器.apk`（与 Release 附件同一文件）
 
-安装包大小：877962 字节  
-SHA-256：`9658890642f74b0951e0884f0c1ede9c8820257cb3cf7380c020625d518d2b20`
+安装包大小：636298 字节  
+SHA-256：`b4a8e2b70ab2cda3e67a8479041e06421b1a9f0f7533a584c75b7fe9d1317896`
 
 ## 安装
 
