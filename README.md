@@ -15,6 +15,7 @@
 ## API 模式（v1.3 新增，可选，默认关闭）
 
 - 在开始页或「≡ 菜单 → AI 设置」填入自己的 OpenAI 兼容接口（Base URL / API Key）；模型可点「自动提取模型」从接口的 /models 列表自动拉取并下拉选择，模型留空时保存/测试也会自动提取并选用第一个模型。开启后可：
+  - JSON 解析容错：请求默认带 response_format json_object（不支持时自动去掉重试）；输出带思考块/代码围栏/说明文字/注释/尾逗号时自动清理提取；仍无法解析或输出被截断时自动追加一次「只输出合法 JSON」修复请求并提高输出上限。
   - 在政治页「AI 政策」输入任意政策意图（建军、打压某国、购买资源、研发技术、民生等），AI 给出分析、具体描述与恰好 3 个方案（政策点、条件、代价、后果与实时影响预览）；所有数值影响由游戏内效果脚本按参数实时计算并做白名单/限幅校验，AI 只填参数不做计算。
   - 在国策页用 AI 对当前/下一个国策做 ±30% 内的奖励与成本微调（3 个选项）。
   - 与每个国家的像素风小人进行微信式外交聊天（近乎全屏的微信式布局：左侧对话列表、右侧大消息区、底部紧凑输入栏与提议工具条）、看朋友圈（每个国家开局即有动态，并随战争、同盟、贸易、科研、国策、关系变化等实时本地更新，不靠 AI 生成；支持全部/各国筛选、点赞与发表）；AI 国家会在不同时间主动来找你；后台可开关 AI 国家之间的自动外交（按调用级别限频，失败自动回退内置 AI）。
@@ -24,12 +25,12 @@
 
 ## 下载
 
-- 直接下载安装包（Release v1.6）：https://github.com/gisgkbcsj/country-simulator/releases/download/v1.6/country-simulator.apk
+- 直接下载安装包（Release v1.7）：https://github.com/gisgkbcsj/country-simulator/releases/download/v1.7/country-simulator.apk
 - Release 页面：https://github.com/gisgkbcsj/country-simulator/releases/latest
 - 仓库内文件：`国家模拟器.apk`（与 Release 附件同一文件）
 
 安装包大小：681354 字节  
-SHA-256：`d81919c9aa38db0fa3bed9e0211abd520540a51c5f1bd8c09872f9bab1191faf`
+SHA-256：`efdfa2372a4b54dc30c476b81be73b85a8b908611a78813b7657ab629cdea7f2`
 
 ## 安装
 
